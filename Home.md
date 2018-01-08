@@ -1,4 +1,4 @@
-Welcome to WUDSN IDE
+Welcome to WUDSN IDE.
 
 This is a first attempt to bring WUDSN IDE to on open-source repository.
 
